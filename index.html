@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoe Configurator</title>
+    <script type="module" crossorigin src="/shoe-configurator/assets/index-wOgBx5-_.js"></script>
+    <link rel="stylesheet" crossorigin href="/shoe-configurator/assets/index-D8AHyAML.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="stage">
+        <canvas id="scene"></canvas>
+        <p class="hint">Drag to rotate · scroll to zoom · click a part to select it</p>
+      </section>
+      <aside class="panel">
+        <header>
+          <p class="eyebrow">Shoe Configurator</p>
+          <h1 id="model-name">Retro Runner</h1>
+        </header>
+        <div class="models" id="models"></div>
+        <div class="current">
+          <span class="label">Selected part</span>
+          <strong id="current-name"></strong>
+        </div>
+        <div class="swatches" id="swatches"></div>
+        <label class="custom">
+          <span>Custom colour</span>
+          <input type="color" id="custom-color" />
+        </label>
+        <ul class="parts" id="parts"></ul>
+        <div class="actions">
+          <button id="reset" type="button">Reset to white</button>
+          <button id="random" type="button">Surprise me</button>
+        </div>
+        <div class="actions">
+          <button id="save" type="button">Save design</button>
+          <button id="shot" type="button">Download PNG</button>
+        </div>
+        <section class="gallery-wrap">
+          <h2>My designs</h2>
+          <p class="empty" id="gallery-empty">No saved designs yet. Click “Save design”.</p>
+          <ul class="gallery" id="gallery"></ul>
+        </section>
+      </aside>
+    </main>
+  </body>
+</html>
